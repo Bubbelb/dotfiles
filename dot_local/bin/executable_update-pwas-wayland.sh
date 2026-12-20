@@ -164,7 +164,7 @@ for J in $(seq 0 $((${#BROWSERLIST[@]}-1)) ) ; do
                 icon_chg="ok"
             else
                 icon_chg="UPDATED"
-                sed -i "s/^StartupWMClass\s*=\s*.*/StartupWMClass=${icon_ln}/" ${dtfile}
+                sed -i "s#^StartupWMClass\s*=\s*.*#StartupWMClass=${icon_ln}#" ${dtfile}
             fi
             if [[ -z "${nodis_ln}" ]] || [[ "${nodis_ln}" == "false" ]] ; then
                 nodis_chk="ok"
