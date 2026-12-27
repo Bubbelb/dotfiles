@@ -5,12 +5,10 @@ format = """
 ${custom.yazi}\
 [](base02)\
 $os\
-$directory\
-[](fg:sol_blue)\
 $git_branch\
 $git_status\
-[ ](bg:base02)\
-[](fg:base02)\
+$directory\
+[](fg:sol_blue)\
 $fill\
 $cmd_duration\
 $status\
@@ -26,9 +24,9 @@ $character"""
 
 #add_newline = true
 
-palette = 'solarized_light'
+palette = 'solarized'
 
-[palettes.solarized_light]
+[palettes.solarized]
 # background and content tones:
 #                           # DARK MODE             | LIGHT MODE
 base03        = '#002b36'   # background            | -
@@ -141,13 +139,13 @@ style = "bg:sol_cyan"
 format = '[[](fg:sol_cyan)🦆[](fg:sol_cyan)]($style)'
 
 [status]
-style = 'bg:sol_red fg:base03'
-format = '[[](fg:sol_red)$symbol$common_meaning$signal_name$maybe_int[](fg:sol_red)]($style) '
+style = 'bg:sol_red fg:base2 bold'
+format = '[[](fg:sol_red)$symbol$common_meaning$signal_name$maybe_int[](fg:sol_red)]($style)'
 symbol = '✖️'
 map_symbol = true
 disabled = false
 
 [cmd_duration]
 min_time = 5000
-style = 'bold bg:sol_yellow fg:base02'
+style = 'bold bg:sol_yellow fg:base2 bold'
 format = '[[](fg:sol_yellow) ⧖ $duration[](fg:sol_yellow)]($style)'
