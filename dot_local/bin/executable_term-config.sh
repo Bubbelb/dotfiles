@@ -11,7 +11,7 @@ PKGS_ARCH=( \
     wl-clipboard libnotify \
     fish fisher jq shfmt \
     openssl socat ldns mosh kitty-terminfo \
-    bzip2 gzip zstd unzip yq )
+    bzip2 gzip zstd unzip yq starship )
 
 PKGS_ALPINE=( \
     bat eza fd ripgrep trash-cli rsync file fcron sshfs curl most \
@@ -24,7 +24,7 @@ PKGS_ALPINE=( \
     clipboard wl-clipboard wlroots libnotify \
     fish jq shfmt \
     openssl socat drill mosh libcap-utils libcap-setcap kitty-terminfo \
-    bzip2 gzip zstd unzip yq musl-locales )
+    bzip2 gzip zstd unzip yq musl-locales starship )
 PKGS_ALPINE_EDGE_MAIN=( lua5.5-libs )
 PKGS_ALPINE_EDGE_COMMUNITY=( yazi yazi-cli )
 PKGS_ALPINE_EDGE_TESTING=( ouch )
