@@ -8,9 +8,9 @@ require('lualine').setup {
         -- theme = 'everforest',
         theme = function()
                     if vim.g.is_day then
-                        return 'solarized_light'
-                    else
                         return 'solarized_dark'
+                    else
+                        return 'solarized_light'
                     end
                 end,
         component_separators = { left = '', right = '' },
