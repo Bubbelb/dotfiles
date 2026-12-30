@@ -3,7 +3,7 @@ if status --is-interactive ; and set -q SSH_TTY ; and ! test "$TMUX_AT_LOGIN" = 
 end
 
 ## Set the theme
-fish_config theme choose "Gruvbox Medium"
+fish_config theme choose "solarized"
 
 ## Run fastfetch as welcome message
 function fish_greeting
