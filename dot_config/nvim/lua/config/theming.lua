@@ -1,6 +1,6 @@
 vim.pack.add({
     'https://github.com/nvim-tree/nvim-web-devicons',
-    { src = 'https://codeberg.org/lifepillar/vim-solarized8', branch = 'neovim' },
+    { src = 'https://codeberg.org/lifepillar/vim-solarized8', version = 'neovim' },
     'https://github.com/JManch/sunset.nvim',
 })
 
